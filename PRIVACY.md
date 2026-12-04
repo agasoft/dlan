@@ -1,0 +1,79 @@
+# Dlan – politika privatnosti
+
+Poslednja izmena: 4. decembar 2026.
+
+Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
+
+## Ukratko
+
+- Dlan **nema dozvolu za pristup internetu** i ništa ne šalje nikome: ni autoru, ni trećim stranama.
+- Nema naloga, oglasa ni analitike.
+- Svi podaci ostaju na vašem telefonu.
+
+## Koje podatke Dlan koristi i zašto
+
+- **Spisak instaliranih aplikacija.** Dlan mora da zna koje aplikacije imate, da bi ih prikazao, pretraživao i (ako to izaberete) sam razvrstao u fascikle. Spisak se ne čuva nigde osim na telefonu.
+- **Vaš raspored.** Fascikle, polica, preimenovane aplikacije, prečice i vidžeti čuvaju se u memoriji aplikacije na telefonu. Uz njih se čuvaju i male ikonice aplikacija, da bi aplikacija koja još nije instalirana (npr. na novom telefonu) imala svoju ikonicu.
+- **Nedavno otvarane aplikacije.** Pamti se poslednjih nekoliko aplikacija otvorenih iz Dlana, samo na telefonu. Prikaz možete isključiti u podešavanjima.
+- **Broj nepročitanih obaveštenja.** Neke aplikacije same javljaju launcheru broj nepročitanih poruka (sistemska poruka BADGE_COUNT_UPDATE). Dlan pamti samo taj broj i paket aplikacije, da bi ga prikazao i izgovorio. Dlan **ne čita sadržaj obaveštenja** i nema pristup obaveštenjima.
+- **Prečice i vidžeti.** Prikazuju se pomoću sistema Android; njihov sadržaj daje sama aplikacija kojoj pripadaju.
+
+## Rezervne kopije
+
+- **Ručna rezervna kopija** pravi se samo kad je vi pokrenete, u fajl i na mesto koje sami izaberete (telefon, Google Disk ili drugo).
+- **Automatska rezervna kopija Androida:** ako je na telefonu uključena, Android čuva podešavanja i raspored Dlana na vašem Google nalogu i vraća ih kad Dlan instalirate na novom telefonu. To radi Google, po podešavanjima vašeg telefona; autor Dlana te podatke ne vidi.
+- **Uvoz iz Microsoft Launcher-a** čita samo fajl koji sami izaberete.
+
+## Dozvole
+
+- **Zahtev za deinstaliranje aplikacija** – za radnju „Deinstaliraj“; sistem uvek traži vašu potvrdu.
+- **Otvaranje panela sa obaveštenjima** – za pokret prevlačenja nadole po početnom ekranu.
+
+## Deca
+
+Dlan nije namenjen posebno deci i ne prikuplja podatke ni od koga.
+
+## Kontakt
+
+Pitanja i predlozi: agasoft@gmail.com
+
+---
+
+# Dlan – Privacy policy
+
+Last updated: December 4, 2026.
+
+Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
+
+## In short
+
+- Dlan **has no internet permission** and sends nothing to anyone: not to the author, not to third parties.
+- No account, no ads, no analytics.
+- All data stays on your phone.
+
+## What Dlan uses and why
+
+- **The list of installed apps**, to show and search them and, if you choose, to sort them into folders. It is kept only on the phone.
+- **Your layout** (folders, dock, renamed apps, shortcuts, widgets) and small app icons, stored in the app's private storage, so an app that is not installed yet (for example on a new phone) still has its icon.
+- **Recently opened apps** – the last few apps opened from Dlan, only on the phone. You can turn this off in settings.
+- **Unread counts.** Some apps report their unread count to the launcher (the BADGE_COUNT_UPDATE broadcast). Dlan keeps only that number and the app's package name, to show and speak it. Dlan **does not read notification content** and has no notification access.
+- **Shortcuts and widgets** are shown through Android; their content comes from the app they belong to.
+
+## Backups
+
+- **Manual backup** is made only when you start it, to a file and place you choose.
+- **Android Auto Backup:** if enabled on your phone, Android stores Dlan's settings and layout in your Google account and restores them when you install Dlan on a new phone. This is done by Google under your phone's settings; the author of Dlan cannot see this data.
+- **Import from Microsoft Launcher** reads only the file you choose.
+
+## Permissions
+
+- **Request to uninstall apps** – for the "Uninstall" action; Android always asks you to confirm.
+- **Expand the notification panel** – for the swipe-down gesture on the home screen.
+
+## Children
+
+Dlan is not directed at children and collects no data from anyone.
+
+## Contact
+
+Questions and suggestions: agasoft@gmail.com
