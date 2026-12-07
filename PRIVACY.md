@@ -1,6 +1,6 @@
 # Dlan – politika privatnosti
 
-Poslednja izmena: 4. decembar 2026.
+Poslednja izmena: 7. decembar 2026.
 
 Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
 
@@ -15,7 +15,8 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 - **Spisak instaliranih aplikacija.** Dlan mora da zna koje aplikacije imate, da bi ih prikazao, pretraživao i (ako to izaberete) sam razvrstao u fascikle. Spisak se ne čuva nigde osim na telefonu.
 - **Vaš raspored.** Fascikle, polica, preimenovane aplikacije, prečice i vidžeti čuvaju se u memoriji aplikacije na telefonu. Uz njih se čuvaju i male ikonice aplikacija, da bi aplikacija koja još nije instalirana (npr. na novom telefonu) imala svoju ikonicu.
 - **Nedavno otvarane aplikacije.** Pamti se poslednjih nekoliko aplikacija otvorenih iz Dlana, samo na telefonu. Prikaz možete isključiti u podešavanjima.
-- **Broj nepročitanih obaveštenja.** Neke aplikacije same javljaju launcheru broj nepročitanih poruka (sistemska poruka BADGE_COUNT_UPDATE). Dlan pamti samo taj broj i paket aplikacije, da bi ga prikazao i izgovorio. Dlan **ne čita sadržaj obaveštenja** i nema pristup obaveštenjima.
+- **Broj nepročitanih obaveštenja.** Neke aplikacije same javljaju launcheru broj nepročitanih poruka (sistemska poruka BADGE_COUNT_UPDATE). Dlan pamti samo taj broj i paket aplikacije, da bi ga prikazao i izgovorio.
+- **Brojevi iz obaveštenja (samo ako ih uključite).** Neke aplikacije (npr. Google Poruke i Telefon) ne javljaju broj nepročitanih. Za njih u Podešavanjima Dlana možete sami dozvoliti pristup obaveštenjima. Tada Dlan za svaku aplikaciju samo broji koliko obaveštenja ima. Dlan **ne čita i ne čuva sadržaj obaveštenja** (naslov, tekst, pošiljaoca) i ništa ne šalje. Pristup možete isključiti bilo kad u podešavanjima telefona.
 - **Prečice i vidžeti.** Prikazuju se pomoću sistema Android; njihov sadržaj daje sama aplikacija kojoj pripadaju.
 
 ## Rezervne kopije
@@ -26,6 +27,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 
 ## Dozvole
 
+- **Pristup obaveštenjima** – samo ako ga sami uključite, za brojeve nepročitanih (vidi gore).
 - **Zahtev za deinstaliranje aplikacija** – za radnju „Deinstaliraj“; sistem uvek traži vašu potvrdu.
 - **Otvaranje panela sa obaveštenjima** – za pokret prevlačenja nadole po početnom ekranu.
 
@@ -41,7 +43,7 @@ Pitanja i predlozi: agasoft@gmail.com
 
 # Dlan – Privacy policy
 
-Last updated: December 4, 2026.
+Last updated: December 7, 2026.
 
 Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
 
@@ -56,7 +58,8 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 - **The list of installed apps**, to show and search them and, if you choose, to sort them into folders. It is kept only on the phone.
 - **Your layout** (folders, dock, renamed apps, shortcuts, widgets) and small app icons, stored in the app's private storage, so an app that is not installed yet (for example on a new phone) still has its icon.
 - **Recently opened apps** – the last few apps opened from Dlan, only on the phone. You can turn this off in settings.
-- **Unread counts.** Some apps report their unread count to the launcher (the BADGE_COUNT_UPDATE broadcast). Dlan keeps only that number and the app's package name, to show and speak it. Dlan **does not read notification content** and has no notification access.
+- **Unread counts.** Some apps report their unread count to the launcher (the BADGE_COUNT_UPDATE broadcast). Dlan keeps only that number and the app's package name, to show and speak it.
+- **Counts from notifications (only if you turn them on).** Some apps (for example Google Messages and Phone) do not report unread counts. For them you can allow notification access in Dlan settings. Dlan then only counts how many notifications each app has. Dlan **does not read or store notification content** (title, text, sender) and sends nothing anywhere. You can turn the access off at any time in your phone's settings.
 - **Shortcuts and widgets** are shown through Android; their content comes from the app they belong to.
 
 ## Backups
@@ -67,6 +70,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 
 ## Permissions
 
+- **Notification access** – only if you turn it on, for unread counts (see above).
 - **Request to uninstall apps** – for the "Uninstall" action; Android always asks you to confirm.
 - **Expand the notification panel** – for the swipe-down gesture on the home screen.
 
