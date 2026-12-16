@@ -1,6 +1,6 @@
 # Dlan – politika privatnosti
 
-Poslednja izmena: 15. decembar 2026.
+Poslednja izmena: 16. decembar 2026.
 
 Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
 
@@ -19,6 +19,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 - **Brojevi iz obaveštenja (samo ako ih uključite).** Neke aplikacije (npr. Google Poruke i Telefon) ne javljaju broj nepročitanih. Za njih u Podešavanjima Dlana možete sami dozvoliti pristup obaveštenjima. Tada Dlan za svaku aplikaciju samo broji koliko obaveštenja ima. Dlan **ne čita i ne čuva sadržaj obaveštenja** (naslov, tekst, pošiljaoca) i ništa ne šalje. Pristup možete isključiti bilo kad u podešavanjima telefona.
 - **Prečice i vidžeti.** Prikazuju se pomoću sistema Android; njihov sadržaj daje sama aplikacija kojoj pripadaju.
 - **Kalendar (samo ako ga uključite).** Na ekranu Danas Dlan može da prikaže događaje za danas i sutra iz kalendara na telefonu (uključujući Google kalendar). Za to traži dozvolu za kalendar tek kad uključite taj odeljak. Događaji se samo čitaju i prikazuju; Dlan ih ne čuva, ne menja i ništa ne šalje.
+- **Brze beleške** na ekranu Danas čuvaju se samo na telefonu, zajedno sa rasporedom, i ulaze u rezervnu kopiju Dlana.
 - **Sledeći alarm i stanje baterije** na ekranu Danas čitaju se iz sistema, samo za prikaz.
 
 ## Rezervne kopije
@@ -46,7 +47,7 @@ Pitanja i predlozi: agasoft@gmail.com
 
 # Dlan – Privacy policy
 
-Last updated: December 15, 2026.
+Last updated: December 16, 2026.
 
 Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
 
@@ -65,6 +66,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 - **Counts from notifications (only if you turn them on).** Some apps (for example Google Messages and Phone) do not report unread counts. For them you can allow notification access in Dlan settings. Dlan then only counts how many notifications each app has. Dlan **does not read or store notification content** (title, text, sender) and sends nothing anywhere. You can turn the access off at any time in your phone's settings.
 - **Shortcuts and widgets** are shown through Android; their content comes from the app they belong to.
 - **Calendar (only if you turn it on).** The Today screen can show today's and tomorrow's events from the calendars on your phone (including Google Calendar). Dlan asks for calendar permission only when you turn that section on. Events are only read and shown; Dlan does not store or change them and sends nothing anywhere.
+- **Quick notes** on the Today screen are stored only on the phone, together with the layout, and are included in the Dlan backup.
 - **Next alarm and battery status** on the Today screen are read from the system, only to show them.
 
 ## Backups
