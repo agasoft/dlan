@@ -1,14 +1,13 @@
 # Dlan – politika privatnosti
 
-Poslednja izmena: 16. decembar 2026.
+Poslednja izmena: 17. decembar 2026.
 
 Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
 
 ## Ukratko
 
-- Dlan **nema dozvolu za pristup internetu** i ništa ne šalje nikome: ni autoru, ni trećim stranama.
-- Nema naloga, oglasa ni analitike.
-- Svi podaci ostaju na vašem telefonu.
+- Dlan **ne šalje ništa autoru** i nema naloga, oglasa ni analitike.
+- Internet koristi **samo odeljak Vreme** na ekranu Danas, i to samo ako ga sami uključite: tada servisu Open-Meteo šalje koordinate grada koji ste izabrali, da bi dobio prognozu. Ništa drugo ne napušta telefon.
 
 ## Koje podatke Dlan koristi i zašto
 
@@ -19,6 +18,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 - **Brojevi iz obaveštenja (samo ako ih uključite).** Neke aplikacije (npr. Google Poruke i Telefon) ne javljaju broj nepročitanih. Za njih u Podešavanjima Dlana možete sami dozvoliti pristup obaveštenjima. Tada Dlan za svaku aplikaciju samo broji koliko obaveštenja ima. Dlan **ne čita i ne čuva sadržaj obaveštenja** (naslov, tekst, pošiljaoca) i ništa ne šalje. Pristup možete isključiti bilo kad u podešavanjima telefona.
 - **Prečice i vidžeti.** Prikazuju se pomoću sistema Android; njihov sadržaj daje sama aplikacija kojoj pripadaju.
 - **Kalendar (samo ako ga uključite).** Na ekranu Danas Dlan može da prikaže događaje za danas i sutra iz kalendara na telefonu (uključujući Google kalendar). Za to traži dozvolu za kalendar tek kad uključite taj odeljak. Događaji se samo čitaju i prikazuju; Dlan ih ne čuva, ne menja i ništa ne šalje.
+- **Vreme (samo ako ga uključite).** Grad birate sami, pretragom po nazivu; Dlan ne koristi lokaciju telefona. Naziv koji ukucate pri pretrazi i, posle izbora, koordinate tog grada šalju se servisu Open-Meteo (open-meteo.com), najviše jednom u 30 minuta i samo dok je ekran Danas prikazan. Kao i svaki internet servis, Open-Meteo pri tome vidi i IP adresu telefona. Prognoza se čuva samo na telefonu. Open-Meteo ne traži nalog; njegova pravila privatnosti su na open-meteo.com.
 - **Brze beleške** na ekranu Danas čuvaju se samo na telefonu, zajedno sa rasporedom, i ulaze u rezervnu kopiju Dlana.
 - **Sledeći alarm i stanje baterije** na ekranu Danas čitaju se iz sistema, samo za prikaz.
 
@@ -32,6 +32,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 
 - **Pristup obaveštenjima** – samo ako ga sami uključite, za brojeve nepročitanih (vidi gore).
 - **Čitanje kalendara** – samo ako uključite odeljak Kalendar na ekranu Danas (vidi gore).
+- **Internet** – samo za odeljak Vreme na ekranu Danas, ako ga uključite (vidi gore).
 - **Zahtev za deinstaliranje aplikacija** – za radnju „Deinstaliraj“; sistem uvek traži vašu potvrdu.
 - **Otvaranje panela sa obaveštenjima** – za pokret prevlačenja nadole po početnom ekranu.
 
@@ -47,15 +48,14 @@ Pitanja i predlozi: agasoft@gmail.com
 
 # Dlan – Privacy policy
 
-Last updated: December 16, 2026.
+Last updated: December 17, 2026.
 
 Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
 
 ## In short
 
-- Dlan **has no internet permission** and sends nothing to anyone: not to the author, not to third parties.
-- No account, no ads, no analytics.
-- All data stays on your phone.
+- Dlan **sends nothing to the author** and has no account, ads or analytics.
+- **Only the Weather section** of the Today screen uses the internet, and only if you turn it on: it then sends the coordinates of the city you chose to Open-Meteo to get the forecast. Nothing else leaves the phone.
 
 ## What Dlan uses and why
 
@@ -66,6 +66,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 - **Counts from notifications (only if you turn them on).** Some apps (for example Google Messages and Phone) do not report unread counts. For them you can allow notification access in Dlan settings. Dlan then only counts how many notifications each app has. Dlan **does not read or store notification content** (title, text, sender) and sends nothing anywhere. You can turn the access off at any time in your phone's settings.
 - **Shortcuts and widgets** are shown through Android; their content comes from the app they belong to.
 - **Calendar (only if you turn it on).** The Today screen can show today's and tomorrow's events from the calendars on your phone (including Google Calendar). Dlan asks for calendar permission only when you turn that section on. Events are only read and shown; Dlan does not store or change them and sends nothing anywhere.
+- **Weather (only if you turn it on).** You choose the city yourself by searching for its name; Dlan does not use the phone's location. The name you type when searching and, once chosen, that city's coordinates are sent to Open-Meteo (open-meteo.com), at most every 30 minutes and only while the Today screen is shown. Like any internet service, Open-Meteo also sees the phone's IP address. The forecast is stored only on the phone. Open-Meteo needs no account; its privacy terms are at open-meteo.com.
 - **Quick notes** on the Today screen are stored only on the phone, together with the layout, and are included in the Dlan backup.
 - **Next alarm and battery status** on the Today screen are read from the system, only to show them.
 
@@ -79,6 +80,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 
 - **Notification access** – only if you turn it on, for unread counts (see above).
 - **Read calendar** – only if you turn on the Calendar section of the Today screen (see above).
+- **Internet** – only for the Weather section of the Today screen, if you turn it on (see above).
 - **Request to uninstall apps** – for the "Uninstall" action; Android always asks you to confirm.
 - **Expand the notification panel** – for the swipe-down gesture on the home screen.
 
