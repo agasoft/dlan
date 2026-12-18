@@ -1,13 +1,13 @@
 # Dlan – politika privatnosti
 
-Poslednja izmena: 17. decembar 2026.
+Poslednja izmena: 18. decembar 2026.
 
 Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
 
 ## Ukratko
 
 - Dlan **ne šalje ništa autoru** i nema naloga, oglasa ni analitike.
-- Internet koristi **samo odeljak Vreme** na ekranu Danas, i to samo ako ga sami uključite: tada servisu Open-Meteo šalje koordinate grada koji ste izabrali, da bi dobio prognozu. Ništa drugo ne napušta telefon.
+- Internet koriste **samo odeljci Vreme i Vesti** na ekranu Danas, i to samo ako ih sami uključite: Vreme servisu Open-Meteo šalje koordinate grada koji ste izabrali, a Vesti preuzimaju naslove sa sajta koji ste izabrali. Ništa drugo ne napušta telefon.
 
 ## Koje podatke Dlan koristi i zašto
 
@@ -19,6 +19,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 - **Prečice i vidžeti.** Prikazuju se pomoću sistema Android; njihov sadržaj daje sama aplikacija kojoj pripadaju.
 - **Kalendar (samo ako ga uključite).** Na ekranu Danas Dlan može da prikaže događaje za danas i sutra iz kalendara na telefonu (uključujući Google kalendar). Za to traži dozvolu za kalendar tek kad uključite taj odeljak. Događaji se samo čitaju i prikazuju; Dlan ih ne čuva, ne menja i ništa ne šalje.
 - **Vreme (samo ako ga uključite).** Grad birate sami, pretragom po nazivu; Dlan ne koristi lokaciju telefona. Naziv koji ukucate pri pretrazi i, posle izbora, koordinate tog grada šalju se servisu Open-Meteo (open-meteo.com), najviše jednom u 30 minuta i samo dok je ekran Danas prikazan. Kao i svaki internet servis, Open-Meteo pri tome vidi i IP adresu telefona. Prognoza se čuva samo na telefonu. Open-Meteo ne traži nalog; njegova pravila privatnosti su na open-meteo.com.
+- **Vesti (samo ako ih uključite).** Dlan preuzima najnovije naslove direktno sa sajta čiju ste adresu sami uneli, najviše jednom u 30 minuta i samo dok je ekran Danas prikazan. Taj sajt pri tome vidi IP adresu telefona i da ga je pozvao Dlan, kao kad bilo koja aplikacija za vesti preuzima feed. Ništa se ne šalje osim samog zahteva za feed. Vest koju otvorite otvara se u aplikaciji Čitač vesti (ako je instalirana) ili u pregledaču.
 - **Brze beleške** na ekranu Danas čuvaju se samo na telefonu, zajedno sa rasporedom, i ulaze u rezervnu kopiju Dlana.
 - **Sledeći alarm i stanje baterije** na ekranu Danas čitaju se iz sistema, samo za prikaz.
 
@@ -32,7 +33,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 
 - **Pristup obaveštenjima** – samo ako ga sami uključite, za brojeve nepročitanih (vidi gore).
 - **Čitanje kalendara** – samo ako uključite odeljak Kalendar na ekranu Danas (vidi gore).
-- **Internet** – samo za odeljak Vreme na ekranu Danas, ako ga uključite (vidi gore).
+- **Internet** – samo za odeljke Vreme i Vesti na ekranu Danas, ako ih uključite (vidi gore).
 - **Zahtev za deinstaliranje aplikacija** – za radnju „Deinstaliraj“; sistem uvek traži vašu potvrdu.
 - **Otvaranje panela sa obaveštenjima** – za pokret prevlačenja nadole po početnom ekranu.
 
@@ -48,14 +49,14 @@ Pitanja i predlozi: agasoft@gmail.com
 
 # Dlan – Privacy policy
 
-Last updated: December 17, 2026.
+Last updated: December 18, 2026.
 
 Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
 
 ## In short
 
 - Dlan **sends nothing to the author** and has no account, ads or analytics.
-- **Only the Weather section** of the Today screen uses the internet, and only if you turn it on: it then sends the coordinates of the city you chose to Open-Meteo to get the forecast. Nothing else leaves the phone.
+- **Only the Weather and News sections** of the Today screen use the internet, and only if you turn them on: Weather sends the coordinates of the city you chose to Open-Meteo, and News downloads headlines from the site you chose. Nothing else leaves the phone.
 
 ## What Dlan uses and why
 
@@ -67,6 +68,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 - **Shortcuts and widgets** are shown through Android; their content comes from the app they belong to.
 - **Calendar (only if you turn it on).** The Today screen can show today's and tomorrow's events from the calendars on your phone (including Google Calendar). Dlan asks for calendar permission only when you turn that section on. Events are only read and shown; Dlan does not store or change them and sends nothing anywhere.
 - **Weather (only if you turn it on).** You choose the city yourself by searching for its name; Dlan does not use the phone's location. The name you type when searching and, once chosen, that city's coordinates are sent to Open-Meteo (open-meteo.com), at most every 30 minutes and only while the Today screen is shown. Like any internet service, Open-Meteo also sees the phone's IP address. The forecast is stored only on the phone. Open-Meteo needs no account; its privacy terms are at open-meteo.com.
+- **News (only if you turn it on).** Dlan downloads the latest headlines straight from the site whose address you entered, at most every 30 minutes and only while the Today screen is shown. That site sees the phone's IP address and that Dlan made the request, as with any news app fetching a feed. Nothing is sent except the request for the feed itself. An article you open opens in the Čitač vesti (News Reader) app if it's installed, otherwise in the browser.
 - **Quick notes** on the Today screen are stored only on the phone, together with the layout, and are included in the Dlan backup.
 - **Next alarm and battery status** on the Today screen are read from the system, only to show them.
 
@@ -80,7 +82,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 
 - **Notification access** – only if you turn it on, for unread counts (see above).
 - **Read calendar** – only if you turn on the Calendar section of the Today screen (see above).
-- **Internet** – only for the Weather section of the Today screen, if you turn it on (see above).
+- **Internet** – only for the Weather and News sections of the Today screen, if you turn them on (see above).
 - **Request to uninstall apps** – for the "Uninstall" action; Android always asks you to confirm.
 - **Expand the notification panel** – for the swipe-down gesture on the home screen.
 
