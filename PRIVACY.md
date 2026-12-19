@@ -1,6 +1,6 @@
 # Dlan – politika privatnosti
 
-Poslednja izmena: 18. decembar 2026.
+Poslednja izmena: 19. decembar 2026.
 
 Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i slabovide korisnike. Ovaj dokument objašnjava koje podatke Dlan koristi i šta se sa njima dešava.
 
@@ -22,6 +22,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 - **Vesti (samo ako ih uključite).** Dlan preuzima najnovije naslove direktno sa sajta čiju ste adresu sami uneli, najviše jednom u 30 minuta i samo dok je ekran Danas prikazan. Taj sajt pri tome vidi IP adresu telefona i da ga je pozvao Dlan, kao kad bilo koja aplikacija za vesti preuzima feed. Ništa se ne šalje osim samog zahteva za feed. Vest koju otvorite otvara se u aplikaciji Čitač vesti (ako je instalirana) ili u pregledaču.
 - **Brze beleške** na ekranu Danas čuvaju se samo na telefonu, zajedno sa rasporedom, i ulaze u rezervnu kopiju Dlana.
 - **Sledeći alarm i stanje baterije** na ekranu Danas čitaju se iz sistema, samo za prikaz.
+- **Korišćenje aplikacija (samo ako to izaberete).** Kad uključite „Sve aplikacije na početnim ekranima“ i izaberete redosled po korišćenju, Dlan jednom pročita koliko ste koju aplikaciju koristili u poslednjih 30 dana, da bi ih tim redom poređao. Za to je potreban „Pristup korišćenju“, koji sami uključujete u podešavanjima telefona. Ti podaci se samo čitaju na telefonu, ne čuvaju se i nikud se ne šalju.
 
 ## Rezervne kopije
 
@@ -33,6 +34,7 @@ Dlan je početni ekran (launcher) za Android, napravljen pre svega za slepe i sl
 
 - **Pristup obaveštenjima** – samo ako ga sami uključite, za brojeve nepročitanih (vidi gore).
 - **Čitanje kalendara** – samo ako uključite odeljak Kalendar na ekranu Danas (vidi gore).
+- **Pristup korišćenju** – samo ako izaberete redosled po korišćenju (vidi gore).
 - **Internet** – samo za odeljke Vreme i Vesti na ekranu Danas, ako ih uključite (vidi gore).
 - **Zahtev za deinstaliranje aplikacija** – za radnju „Deinstaliraj“; sistem uvek traži vašu potvrdu.
 - **Otvaranje panela sa obaveštenjima** – za pokret prevlačenja nadole po početnom ekranu.
@@ -49,7 +51,7 @@ Pitanja i predlozi: agasoft@gmail.com
 
 # Dlan – Privacy policy
 
-Last updated: December 18, 2026.
+Last updated: December 19, 2026.
 
 Dlan is a home screen (launcher) for Android, made first of all for blind and low-vision users.
 
@@ -71,6 +73,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 - **News (only if you turn it on).** Dlan downloads the latest headlines straight from the site whose address you entered, at most every 30 minutes and only while the Today screen is shown. That site sees the phone's IP address and that Dlan made the request, as with any news app fetching a feed. Nothing is sent except the request for the feed itself. An article you open opens in the Čitač vesti (News Reader) app if it's installed, otherwise in the browser.
 - **Quick notes** on the Today screen are stored only on the phone, together with the layout, and are included in the Dlan backup.
 - **Next alarm and battery status** on the Today screen are read from the system, only to show them.
+- **App usage (only if you choose it).** When you turn on “All apps on the home screens” and choose to order apps by usage, Dlan reads once how much you used each app in the last 30 days, to order them that way. This needs “Usage access”, which you turn on yourself in the phone's settings. The data is only read on the phone, not stored and not sent anywhere.
 
 ## Backups
 
@@ -82,6 +85,7 @@ Dlan is a home screen (launcher) for Android, made first of all for blind and lo
 
 - **Notification access** – only if you turn it on, for unread counts (see above).
 - **Read calendar** – only if you turn on the Calendar section of the Today screen (see above).
+- **Usage access** – only if you choose to order apps by usage (see above).
 - **Internet** – only for the Weather and News sections of the Today screen, if you turn them on (see above).
 - **Request to uninstall apps** – for the "Uninstall" action; Android always asks you to confirm.
 - **Expand the notification panel** – for the swipe-down gesture on the home screen.
